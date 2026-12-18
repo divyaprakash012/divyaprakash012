@@ -63,9 +63,3 @@ An Excel-based data analytics project exploring India's Consumer Price Index (CP
 </p>
 
 ---
-
-<p align="center">
-  <b>💡 Turning Data into Insights, and Insights into Impact.</b>
-  <br/><br/>
-  ⭐ Thanks for visiting my GitHub profile!
-</p>
